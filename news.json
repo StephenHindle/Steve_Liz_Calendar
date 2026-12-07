@@ -2,10 +2,20 @@
  "source": "ABC News SA Top Stories",
  "items": [
   {
+   "title": "Teen injured after disturbance at popular beach",
+   "link": "https://www.abc.net.au/news/2026-12-07/teen-injured-after-disturbance-at-popular-beach/107469250",
+   "published": "2026-12-07T00:13:57+00:00"
+  },
+  {
    "title": "Chronic pain shatters teen's football dreams, as experts call for data collection",
    "link": "https://www.abc.net.au/news/2026-12-07/australia-yet-to-recognise-chronic-pain-in-line-with-who/107417320",
    "published": "2026-12-06T19:17:48+00:00"
+  },
+  {
+   "title": "Avocado prices rise after extreme weather smashes supply",
+   "link": "https://www.abc.net.au/news/2026-12-07/avocado-prices-rise-after-extreme-weather-smashes-supply/107442248",
+   "published": "2026-12-06T23:30:17+00:00"
   }
  ],
- "updated": "2026-12-06T21:48:07.814388+00:00"
+ "updated": "2026-12-07T03:22:57.618064+00:00"
 }
