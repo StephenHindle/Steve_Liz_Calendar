@@ -2,14 +2,14 @@
  "source": "ABC News SA Top Stories",
  "items": [
   {
+   "title": "CFS rescues newborn dachshund puppies from pile of sticks",
+   "link": "https://www.abc.net.au/news/2026-12-16/sa-dachshund-adelaide-hills-missing-pile-of-sticks-with-puppies/107507794",
+   "published": "2026-12-16T07:38:55+00:00"
+  },
+  {
    "title": "SA government commits $103m loan to complete golf course upgrade",
    "link": "https://www.abc.net.au/news/2026-12-16/north-adelaide-golf-course-million-dollar-loan/107505396",
    "published": "2026-12-16T01:43:11+00:00"
-  },
-  {
-   "title": "Award-winning Pitjantjatjara artist dies aged 82",
-   "link": "https://www.abc.net.au/news/2026-12-16/apy-lands-artist-kunmanara-betty-muffler-dies/107505472",
-   "published": "2026-12-16T03:55:26+00:00"
   },
   {
    "title": "More people with heat-related illness in SA hospitals",
@@ -17,5 +17,5 @@
    "published": "2026-12-15T20:32:17+00:00"
   }
  ],
- "updated": "2026-12-16T05:12:47.043795+00:00"
+ "updated": "2026-12-16T16:18:14.742088+00:00"
 }
