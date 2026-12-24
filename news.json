@@ -2,14 +2,14 @@
  "source": "ABC News SA Top Stories",
  "items": [
   {
+   "title": "How a sand grain's travel history tells a story about Earth's evolution",
+   "link": "https://www.abc.net.au/news/2026-12-25/study-finds-earth-s-history-preserved-in-sand/107523468",
+   "published": "2026-12-24T20:56:17+00:00"
+  },
+  {
    "title": "Nullarbor travellers treated to RFDS plane landing on highway",
    "link": "https://www.abc.net.au/news/2026-12-24/rfds-plane-makes-rare-eyre-highway-landing-eucla-sa-wa/107535088",
    "published": "2026-12-24T07:30:00+00:00"
-  },
-  {
-   "title": "Taxi driver fell asleep at the wheel months before fatal crash, inquest hears",
-   "link": "https://www.abc.net.au/news/2026-12-24/riverland-taxi-driver-microslept-months-before-fatal-2023-crash-/107532536",
-   "published": "2026-12-24T04:34:47+00:00"
   },
   {
    "title": "Modra back behind wheel of same truck involved in tree crash in June",
@@ -17,5 +17,5 @@
    "published": "2026-12-24T01:21:13+00:00"
   }
  ],
- "updated": "2026-12-24T08:44:43.056390+00:00"
+ "updated": "2026-12-24T21:29:09.073695+00:00"
 }
