@@ -2,6 +2,11 @@
  "source": "ABC News SA Top Stories",
  "items": [
   {
+   "title": "End of an era as beloved Adelaide craft store closes after 45 years",
+   "link": "https://www.abc.net.au/news/2026-12-27/glenelg-craft-store-closes-after-four-decades-south-australia/107538992",
+   "published": "2026-12-27T06:33:02+00:00"
+  },
+  {
    "title": "Bunnings facial recognition rollout on track despite data breaches",
    "link": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558",
    "published": "2026-12-26T21:02:18+00:00"
@@ -10,12 +15,7 @@
    "title": "El Niño is an unreliable weather predictor when it comes to SA weather",
    "link": "https://www.abc.net.au/news/2026-12-27/el-ni%C3%B1o-is-an-unreliable-predictor-when-it-comes-to-sa-weather/107521252",
    "published": "2026-12-26T20:59:01+00:00"
-  },
-  {
-   "title": "SA Police investigate death in custody in Adelaide's west",
-   "link": "https://www.abc.net.au/news/2026-12-26/south-australia-police-respond-mile-end-incident-adelaide-west/107537854",
-   "published": "2026-12-26T04:58:58+00:00"
   }
  ],
- "updated": "2026-12-27T02:52:03.328048+00:00"
+ "updated": "2026-12-27T10:06:49.387872+00:00"
 }
